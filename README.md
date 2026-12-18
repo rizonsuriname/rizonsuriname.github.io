@@ -2,19 +2,6 @@
 
 Nederlandstalige, responsive landingspagina geïnspireerd op de inhoudsstructuur van https://www.getrizon.com/ en aangepast voor Rizon Suriname.
 
-## WhatsApp-nummer instellen
-
-1. Open `script.js`.
-2. Zoek bovenaan: `const WHATSAPP_NUMBER = "5978419271";`
-3. Vervang `597XXXXXXXX` door het echte WhatsApp-nummer in internationaal formaat, alleen cijfers. Voor Suriname begint het nummer met `597`.
-4. Sla `script.js` op en upload de bestanden opnieuw. Alle knoppen die naar WhatsApp verwijzen gebruiken automatisch dit nummer en een vooraf ingevuld bericht.
-
-Het WhatsApp-nummer is al ingesteld op +597 841 9271. Alle knoppen met de klasse `.wa-link` gebruiken dit nummer automatisch met een vooraf ingevuld bericht.
-
-## Publiceren
-
-Deze site is statisch en kan worden gehost op GitHub Pages, Netlify of een gewone webhost. Upload de volledige mapstructuur; laat `assets/`, `index.html`, `styles.css` en `script.js` bij elkaar.
-
 ## Belangrijke inhoudelijke notities
 
 - Productbeschrijvingen en wereldwijde cijfers zijn vertaald of samengevat vanaf de officiële Rizon-homepage.
